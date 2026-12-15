@@ -1,0 +1,17 @@
+/* colores, espacios y tipografia de las dos interfaces */
+/* react y php usan los mismos valores */
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-paper: oklch(15% 0.018 24); --color-paper-2: oklch(21% 0.024 24); --color-paper-3: oklch(27% 0.03 28);
+  --color-ink: oklch(94% 0.015 82); --color-ink-2: oklch(82% 0.022 76); --color-muted: oklch(72% 0.025 68);
+  --color-rule: oklch(43% 0.035 34); --color-rule-soft: oklch(31% 0.025 28);
+  --color-accent: oklch(72% 0.17 43); --color-accent-hi: oklch(78% 0.16 43); --color-accent-ink: oklch(18% 0.025 25); --color-accent-soft: oklch(30% 0.05 38); --color-focus: oklch(79% 0.18 43);
+  --color-error: oklch(76% 0.15 25); --color-error-soft: oklch(27% 0.055 24); --color-success: oklch(76% 0.13 151); --color-success-soft: oklch(25% 0.04 150); --color-warning: oklch(82% 0.13 78); --color-warning-soft: oklch(28% 0.05 75);
+  --font-display: "Funnel Display", ui-sans-serif, system-ui, sans-serif; --font-body: "Funnel Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius-card: 22px; --radius-inner: 12px; --radius-pill: 999px;
+  --shadow-card: none;
+  --content-width: 1120px;
+}

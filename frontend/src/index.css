@@ -1,0 +1,33 @@
+/* estilos compartidos de la aplicacion */
+/* base visual y tipografia */
+@import url("https://fonts.googleapis.com/css2?family=Funnel+Display:wght@300;400;500&family=Funnel+Sans:wght@400;500;700&display=swap");
+@import url("../../tokens.css");
+@import url("../../base.css");
+
+:root {
+  color-scheme: dark;
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+html,
+body,
+#root {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body { min-height: 100vh; }
+button,
+input,
+select { font: inherit; }
+
+@media (max-width: 40rem) {
+  :root { font-size: 16px; }
+}

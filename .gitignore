@@ -1,0 +1,12 @@
+**/.env
+!**/.env.example
+**/node_modules/
+**/dist/
+.hallmark/
+*.log
+/docs/
+/design.md
+/frontend/README.md
+*.pdf
+*.pptx
+/backend/public/audio/*.mp3
